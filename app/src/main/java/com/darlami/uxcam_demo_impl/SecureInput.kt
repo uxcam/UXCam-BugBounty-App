@@ -4,7 +4,6 @@ import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import com.darlami.uxcam_demo_impl.SettingActivity.Companion.APP_KEY
 import com.darlami.uxcam_demo_impl.SettingActivity.Companion.PREF_NAME
@@ -17,7 +16,7 @@ class SecureInput : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
+        enableEdgeToEdgeWithLightBarIcons()
         setContentView(R.layout.activity_secure_input)
         btnSave = findViewById(R.id.btn_save)
         etUserName = findViewById(R.id.et_username)
